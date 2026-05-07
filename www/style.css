@@ -1,0 +1,543 @@
+﻿/* ===============================
+   GLOBAL THEME (Dark Dashboard)
+================================ */
+
+body {
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #0f172a, #1e293b);
+  border: none;
+}
+
+.navbar-brand {
+  color: #38bdf8 !important;
+  font-weight: 600;
+}
+
+.navbar-nav > li > a {
+  color: #cbd5f5 !important;
+}
+
+.navbar-nav > li.active > a {
+  background: #1e293b !important;
+  color: #38bdf8 !important;
+}
+
+/* ===============================
+   SIDEBAR
+================================ */
+
+.well {
+  background: #1e293b;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+}
+
+label,
+.control-label,
+.checkbox label,
+.radio label,
+.shiny-input-container > label {
+  color: #cbd5f5;
+}
+
+input,
+select {
+  background: #0f172a !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #334155 !important;
+}
+
+.form-control,
+.selectize-input,
+.selectize-dropdown,
+.selectize-dropdown-content,
+textarea,
+input[type="text"],
+input[type="number"] {
+  background: #0f172a !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #334155 !important;
+}
+
+.selectize-input input,
+.selectize-dropdown-content .option,
+.selectize-dropdown-content .item,
+.selectize-input > div {
+  color: #e2e8f0 !important;
+}
+
+.selectize-dropdown .active,
+.selectize-dropdown-content .active {
+  background: #1e293b !important;
+  color: #e2e8f0 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* File inputs */
+.btn-file,
+.btn-file:hover {
+  background: #334155 !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #475569 !important;
+}
+
+.progress,
+.progress-bar {
+  border-radius: 8px;
+}
+
+.progress-bar {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9) !important;
+}
+
+/* Buttons */
+.btn-primary,
+.fancy-btn {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.btn-primary:hover,
+.fancy-btn:hover {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+}
+
+/* ===============================
+   RESULT DROPDOWN BOXES
+================================ */
+
+.result-box,
+.glass-card,
+.status-card,
+.mini-info-card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 18px;
+  border: 1px solid #334155;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.15);
+  transition: all 0.3s ease;
+}
+
+.result-box:hover,
+.glass-card:hover,
+.status-card:hover,
+.mini-info-card:hover {
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.25);
+}
+
+.result-box summary {
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  color: #38bdf8;
+  outline: none;
+  list-style: none;
+}
+
+.result-box summary::-webkit-details-marker {
+  display: none;
+}
+
+.result-box summary::before {
+  content: "\25B6 ";
+  font-size: 14px;
+  color: #38bdf8;
+}
+
+details[open] > summary::before {
+  content: "\25BC ";
+}
+
+/* ===============================
+   TABLE (DT)
+================================ */
+
+.dataTables_wrapper {
+  color: #e2e8f0;
+}
+
+table.dataTable {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+table.dataTable thead {
+  background: #1e293b;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button,
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate {
+  color: #38bdf8 !important;
+}
+
+/* ===============================
+   PLOT AREA
+================================ */
+
+.shiny-plot-output,
+.js-plotly-plot {
+  background: #0f172a;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* ===============================
+   DOWNLOAD BUTTONS
+================================ */
+
+.btn {
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.btn-default {
+  background-color: #334155;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+}
+
+.btn-default:hover {
+  background-color: #475569;
+  color: #e2e8f0;
+}
+
+/* ===============================
+   Existing dashboard sections
+================================ */
+
+.page-wrapper,
+.hero-section,
+.section-head,
+.info-list,
+.sidebar-card,
+.plot-btn-wrap,
+.input-block {
+  color: #e2e8f0;
+}
+
+.hero-badge,
+.hero-title,
+.hero-subtitle,
+.card-title,
+.card-subtitle,
+h3,
+h4,
+details summary {
+  color: #38bdf8;
+}
+
+pre,
+.shiny-text-output,
+pre code {
+  background: #0f172a;
+  color: #22c55e;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Tabs */
+.nav-tabs {
+  border-bottom: 1px solid #334155 !important;
+}
+
+.tabbable > .nav > li > a,
+.nav-tabs > li > a {
+  color: #cbd5f5 !important;
+  background-color: transparent !important;
+  border: none !important;
+}
+
+.tabbable > .nav > li.active > a,
+.tabbable > .nav > li.active > a:focus,
+.tabbable > .nav > li.active > a:hover,
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:focus,
+.nav-tabs > li.active > a:hover {
+  background-color: #1e293b !important;
+  color: #38bdf8 !important;
+  border-radius: 8px 8px 0 0 !important;
+}
+
+/* Notifications and progress */
+.shiny-notification {
+  background-color: #1e293b !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #334155 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 0 15px rgba(0,0,0,0.45) !important;
+}
+
+.shiny-notification-content {
+  color: #e2e8f0 !important;
+  font-weight: 600;
+}
+
+/* ===== FIX FEATURE TYPE TEXT VISIBILITY ===== */
+
+/* Selected tags (CDS, gene, etc.) */
+.selectize-control.multi .selectize-input > div {
+  background: #e2e8f0 !important;   /* light background */
+  color: #0f172a !important;        /* dark text */
+  font-weight: 600 !important;
+  border-radius: 6px !important;
+  padding: 3px 8px !important;
+}
+
+/* Dropdown options text */
+.selectize-dropdown .option {
+  color: #ffffff !important;
+}
+
+/* Selected/hover option */
+.selectize-dropdown .option.active,
+.selectize-dropdown .option:hover {
+  background: #38bdf8 !important;
+  color: #0f172a !important;
+}
+
+/* ===============================
+   COVERAGE NOTES CARD
+================================ */
+
+.coverage-note-card {
+  position: relative;
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.96), rgba(15, 23, 42, 0.98));
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: 16px;
+  padding: 18px 18px 14px 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+}
+
+.coverage-note-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, #38bdf8, #0ea5e9, #22c55e);
+}
+
+.coverage-note-badge {
+  display: inline-block;
+  background: rgba(56, 189, 248, 0.14);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  margin-bottom: 10px;
+}
+
+.coverage-note-title {
+  color: #e0f2fe !important;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.coverage-note-body p {
+  margin-bottom: 8px;
+  color: #dbeafe;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.coverage-note-body strong {
+  color: #38bdf8;
+  font-weight: 700;
+}
+
+.navbar img {
+  height: 45px;
+  border-radius: 10px;
+  padding: 2px;
+  background: transparent;
+  mix-blend-mode: lighten;
+  transition: 0.3s;
+}
+
+.navbar img:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   FOOTER (Fixed Professional)
+================================ */
+
+.app-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  
+  background: linear-gradient(90deg, #0f172a, #1e293b);
+  color: #cbd5f5;
+  
+  text-align: center;
+  padding: 10px 0;
+  
+  font-size: 13px;
+  letter-spacing: 0.3px;
+  
+  border-top: 1px solid #334155;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+  
+  z-index: 999;
+}
+
+/* Prevent content hiding behind footer */
+body {
+  padding-bottom: 45px;
+}
+
+/* Highlight SCGenix text */
+.app-footer b {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.app-footer:hover {
+  color: #e2e8f0;
+}
+
+/* ===============================
+   NAVBAR BRAND (LOGO + TEXT UPGRADE)
+================================ */
+
+.brand-container {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* LOGO */
+.brand-logo {
+  height: 48px;
+  border-radius: 10px;
+  padding: 3px;
+
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.25);
+
+  transition: 0.3s;
+}
+
+.brand-logo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.4);
+}
+
+/* TEXT BLOCK */
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+/* MAIN NAME */
+.brand-name {
+  font-size: 18px;
+  font-weight: 700;
+
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  letter-spacing: 0.5px;
+}
+
+/* SUBTITLE */
+.brand-subtitle {
+  font-size: 11px;
+  color: #94a3b8;
+  opacity: 0.85;
+}
+
+/* ===============================
+   HOVER TOOLTIP (REAL FIX)
+================================ */
+
+.info-icon {
+  position: relative;
+  display: inline-block;
+  margin-left: 8px;
+  cursor: pointer;
+
+  width: 18px;
+  height: 18px;
+
+  border-radius: 50%;
+  border: 1px solid #38bdf8;
+
+  color: #38bdf8;
+  font-size: 12px;
+  font-weight: bold;
+
+  text-align: center;
+  line-height: 16px;
+}
+
+/* Hidden by default */
+.info-tooltip {
+  visibility: hidden;
+  opacity: 0;
+
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 220px;
+  padding: 8px 10px;
+
+  background: #020617;
+  color: #e2e8f0;
+
+  border: 1px solid #334155;
+  border-radius: 8px;
+
+  font-size: 12px;
+  text-align: center;
+
+  transition: opacity 0.25s ease;
+  z-index: 9999;
+}
+
+/* Arrow */
+.info-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  border-width: 6px;
+  border-style: solid;
+  border-color: #020617 transparent transparent transparent;
+}
+
+/* SHOW ONLY ON HOVER */
+.info-icon:hover .info-tooltip {
+  visibility: visible;
+  opacity: 1;
+}

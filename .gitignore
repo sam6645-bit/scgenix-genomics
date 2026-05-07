@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Ruserdata
+app_data/
+R/.Rhistory
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
